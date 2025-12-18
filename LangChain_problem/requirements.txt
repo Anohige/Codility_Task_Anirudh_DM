@@ -1,0 +1,11 @@
+# LangChain and dependencies for Smart Support Router task
+langchain-core>=0.3.0
+langchain>=0.3.0
+pydantic>=2.7.0
+
+# Testing framework
+pytest>=8.0.0
+pytest-cov>=4.1.0
+
+# Additional utilities
+typing-extensions>=4.12.0
